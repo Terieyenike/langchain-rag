@@ -1,0 +1,73 @@
+# --- Secrets & local env ---
+.env
+.env.*
+!.env.example
+
+/anaconda_projects
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- This project: persisted vector DB (regenerate locally) ---
+chroma_db/
+
+# Optional: keep sample paths in git but ignore heavy local docs
+files/*.pdf
+# files/*.docx
+
+# --- Testing & type-checking ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Editors / IDEs (uncomment if you never commit team settings) ---
+.idea/
+#.vscode/
+
+# --- Logs & temp ---
+*.log
+*.tmp
+*.temp
+.cache/
